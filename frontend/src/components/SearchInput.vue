@@ -60,11 +60,7 @@ const dm = useDownloadManager()
 const { t, locale } = useI18n()
 
 const placeHolderRotation = [
-  'https://open.spotify.com/track/4vfN00PlILRXy5dcXHQE9M',
-  'drugs - EDEN',
-  'Não Gosto Eu Amo - Henrique e Juliano',
-  'Perfect - Ed Sheeran',
-  'Lightning Crashes - Live',
+  'https://open.spotify.com/track/4vfN00PlILRXy5dcXHQE9M'
 ]
 const rotationIndex = ref(0)
 const placeHolder = computed(() => {
